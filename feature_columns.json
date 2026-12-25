@@ -1,0 +1,47 @@
+{
+  "numeric_raw": [
+    "Age",
+    "Education",
+    "JobLevel",
+    "DistanceFromHome",
+    "MonthlyIncome",
+    "MarketSalaryRatio",
+    "PercentSalaryHike",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager",
+    "NumCompaniesWorked",
+    "AvgWeeklyHours",
+    "JobSatisfaction",
+    "EnvironmentSatisfaction",
+    "WorkLifeBalance",
+    "RelationshipSatisfaction",
+    "PerformanceRating",
+    "TrainingTimesLastYear",
+    "SickDaysLastYear"
+  ],
+  "categorical": [
+    "Gender",
+    "MaritalStatus",
+    "EducationField",
+    "Department",
+    "JobRole",
+    "WorkMode",
+    "BusinessTravel",
+    "OverTime"
+  ],
+  "engineered": [
+    "OverallSatisfaction",
+    "BurnoutRiskIndex",
+    "StagnationRatio",
+    "TenureRatio",
+    "ManagerStabilityRatio",
+    "CommuteBurden",
+    "IsEarlyTenure",
+    "UnderpaidHighPerformer",
+    "ExcessWeeklyHours"
+  ]
+}

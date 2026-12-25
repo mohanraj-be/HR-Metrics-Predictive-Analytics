@@ -1,0 +1,112 @@
+{
+  "model_name": "Logistic Regression",
+  "model_file": "best_attrition_model.joblib",
+  "best_params": {
+    "C": 0.05,
+    "class_weight": null
+  },
+  "random_seed": 42,
+  "train_size": 1920,
+  "test_size": 480,
+  "train_attrition_rate": 0.1859375,
+  "test_attrition_rate": 0.18541666666666667,
+  "cv_roc_auc": 0.7974258461050017,
+  "test_roc_auc": 0.7537860283341475,
+  "test_pr_auc": 0.45587642546135776,
+  "test_brier_score": 0.12770769398596843,
+  "default_threshold_0.50": {
+    "precision": 0.5151515151515151,
+    "recall": 0.19101123595505617,
+    "specificity": 0.959079283887468,
+    "f1": 0.2786885245901639,
+    "alert_rate": 0.06875,
+    "confusion_matrix": [
+      [
+        375,
+        16
+      ],
+      [
+        72,
+        17
+      ]
+    ],
+    "net_savings_per_1000": 274374.99999999994,
+    "roi_pct": 159.6363636363636
+  },
+  "f1_optimal_threshold": {
+    "threshold": 0.19,
+    "precision": 0.375,
+    "recall": 0.7078651685393258,
+    "f1": 0.49027237354085607
+  },
+  "recommended_roi_threshold": {
+    "threshold": 0.19,
+    "precision": 0.375,
+    "recall": 0.7078651685393258,
+    "specificity": 0.731457800511509,
+    "f1": 0.49027237354085607,
+    "alert_rate": 0.35,
+    "confusion_matrix": [
+      [
+        286,
+        105
+      ],
+      [
+        26,
+        63
+      ]
+    ],
+    "net_savings_test_cohort": 373799.9999999999,
+    "net_savings_per_1000": 778749.9999999998,
+    "roi_pct": 88.99999999999997
+  },
+  "business_assumptions": {
+    "replacement_cost_usd": 42000.0,
+    "intervention_cost_usd": 2500.0,
+    "assumed_save_rate": 0.3
+  },
+  "top_30pct_capture_rate": 0.5955056179775281,
+  "raw_feature_columns": [
+    "Age",
+    "Gender",
+    "MaritalStatus",
+    "Education",
+    "EducationField",
+    "Department",
+    "JobRole",
+    "JobLevel",
+    "WorkMode",
+    "DistanceFromHome",
+    "BusinessTravel",
+    "MonthlyIncome",
+    "MarketSalaryRatio",
+    "PercentSalaryHike",
+    "StockOptionLevel",
+    "TotalWorkingYears",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager",
+    "NumCompaniesWorked",
+    "OverTime",
+    "AvgWeeklyHours",
+    "JobSatisfaction",
+    "EnvironmentSatisfaction",
+    "WorkLifeBalance",
+    "RelationshipSatisfaction",
+    "PerformanceRating",
+    "TrainingTimesLastYear",
+    "SickDaysLastYear"
+  ],
+  "engineered_features": [
+    "OverallSatisfaction",
+    "BurnoutRiskIndex",
+    "StagnationRatio",
+    "TenureRatio",
+    "ManagerStabilityRatio",
+    "CommuteBurden",
+    "IsEarlyTenure",
+    "UnderpaidHighPerformer",
+    "ExcessWeeklyHours"
+  ]
+}
